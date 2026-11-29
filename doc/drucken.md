@@ -8,7 +8,7 @@
 | [`stl/Deckel.stl`](../stl/Deckel.stl) | Deckel, bereits gedreht (Oberseite aufs Bett) |
 | [`bambu/`](../bambu) | Filament- und Prozessprofile für Bambu Studio |
 
-Die STL-Dateien sind schon in Druckausrichtung gespeichert und lassen sich in jeden Slicer laden.
+Die STL-Dateien sind schon in Druckausrichtung gespeichert und lassen sich in jeden Slicer laden. Das Modell gibt es auch auf [MakerWorld](https://makerworld.com/de/models/3708965-raspi-moode-case), dort lässt es sich direkt aus Bambu Studio heraus drucken.
 
 ## Einstellungen (getestet)
 | | |

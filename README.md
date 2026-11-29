@@ -3,6 +3,8 @@
 3D-druckbares Gehäuse für einen **Raspberry Pi 3B** mit aufgestecktem **AUDIOPHONICS DigiPi+ I2S** (WM8804G, SPDIF-Interface).
 Parametrisch in Blender per Python-Skript modelliert, gedruckt auf einem Bambu Lab P1S.
 
+Auch auf **MakerWorld**: [https://makerworld.com/de/models/3708965-raspi-moode-case](https://makerworld.com/de/models/3708965-raspi-moode-case)
+
 ![Gehäuse geschlossen – USB-Seite und moOde-Schriftzug](assets/render_gehaeuse.png)
 
 ![Gehäuse geschlossen – SD-Seite mit LED-Sichtlöchern, Pi-Anschlüsse](assets/render_schriftzug.png)
