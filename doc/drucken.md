@@ -3,14 +3,16 @@
 ## Dateien
 | Datei | Verwendung |
 |---|---|
-| [`Raspi_DigiPi_Gehaeuse.3mf`](../Raspi_DigiPi_Gehaeuse.3mf) | Fertiges Bambu-Studio-Projekt: beide Teile auf einer Platte, HQ-Profil eingestellt |
+| [`Raspi_DigiPi_Gehaeuse.3mf`](../Raspi_DigiPi_Gehaeuse.3mf) | Fertiges Bambu-Studio-Projekt: beide Teile auf einer Platte, Bambu-Standardprofile (0.20mm Standard, Generic PLA, P1S, Textured PEI) |
 | [`stl/Unterteil.stl`](../stl/Unterteil.stl) | Unterteil, aufrecht (Boden aufs Bett) |
 | [`stl/Deckel.stl`](../stl/Deckel.stl) | Deckel, bereits gedreht (Oberseite aufs Bett) |
-| [`bambu/`](../bambu) | Filament- und Prozessprofile für Bambu Studio |
+| [`bambu/`](../bambu) | Optionale Filament- und Prozessprofile für SUNLU PLA |
 
 Die STL-Dateien sind schon in Druckausrichtung gespeichert und lassen sich in jeden Slicer laden. Das Modell gibt es auch auf [MakerWorld](https://makerworld.com/de/models/3708965-raspi-moode-case), dort lässt es sich direkt aus Bambu Studio heraus drucken.
 
 ## Einstellungen (getestet)
+Die 3MF-Datei ist mit den Bambu-Standardprofilen gespeichert, damit sie ohne zusätzliche Profile funktioniert. Selbst gedruckt wurde mit diesen Einstellungen:
+
 | | |
 |---|---|
 | Drucker | Bambu Lab P1S, Düse 0,4 mm |
@@ -19,7 +21,7 @@ Die STL-Dateien sind schon in Druckausrichtung gespeichert und lassen sich in je
 | Schichthöhe | 0,20 mm |
 | Wände / Füllung | 2 Wände, 20 % Füllung |
 | Stützen | keine |
-| Profil HQ (Standard im Projekt) | max. 100 mm/s – ca. 5 h 30 min, ca. 65 g |
+| Profil HQ | max. 100 mm/s – ca. 5 h 30 min, ca. 65 g |
 | Profil Standard | max. 150 mm/s – ca. 5 h 15 min |
 
 **Profile in Bambu Studio importieren:** *Datei → Importieren → Konfigurationen importieren…* und die JSON-Dateien aus `bambu/` wählen:

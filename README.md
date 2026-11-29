@@ -36,16 +36,16 @@ Auch auf **MakerWorld**: [https://makerworld.com/de/models/3708965-raspi-moode-c
 - 4× Schraube M2.5 × 12 für den Deckel – von oben durch die Säulen und das DigiPi+ in die 20-mm-Bolzen (ersetzen die normalen Schrauben des DigiPi+; Bolzen mit Innengewinde oben)
 
 ## Drucken
-Fertiges Projekt: **`Raspi_DigiPi_Gehaeuse.3mf`** in Bambu Studio öffnen – Unterteil und Deckel liegen bereits auf der Platte (Deckel mit der Oberseite nach unten). Keine Stützen nötig.
+Fertiges Projekt: **`Raspi_DigiPi_Gehaeuse.3mf`** in Bambu Studio öffnen – Unterteil und Deckel liegen bereits auf der Platte (Deckel mit der Oberseite nach unten). Keine Stützen nötig. Das Projekt ist mit den Bambu-Standardprofilen gespeichert (0.20mm Standard, Generic PLA, P1S, Textured PEI) und funktioniert so direkt. Selbst gedruckt wurde mit den eigenen SUNLU-Profilen unten.
 
 | | |
 |---|---|
 | Drucker | Bambu Lab P1S, Düse 0,4 mm, Textured PEI Plate |
 | Filament | SUNLU PLA 1,75 mm – 210 °C (1. Schicht 215 °C), Bett 55 °C |
-| Profil (eingestellt) | 0.20mm SUNLU PLA HQ (100 mm/s) – ca. 5 h 29 min, ca. 65 g |
+| Profil | 0.20mm SUNLU PLA HQ (100 mm/s) – ca. 5 h 29 min, ca. 65 g |
 | Alternativ | 0.20mm SUNLU PLA Standard (150 mm/s) – ca. 5 h 17 min |
 
-Die Profile liegen in [`bambu/`](bambu). Um sie in Bambu Studio dauerhaft verfügbar zu haben: *Datei → Importieren → Konfigurationen importieren…* und die JSON-Dateien wählen.
+Die SUNLU-Profile sind optional und liegen in [`bambu/`](bambu). Um sie in Bambu Studio dauerhaft verfügbar zu haben: *Datei → Importieren → Konfigurationen importieren…* und die JSON-Dateien wählen.
 Einzelne STL-Dateien für andere Slicer: [`stl/`](stl).
 
 ## Anpassen
@@ -62,7 +62,7 @@ Das Skript findet die Schriftart relativ zur geöffneten `Raspi_DigiPi_Gehaeuse.
 |---|---|
 | `build_case.py` | Parametrisches Blender-Skript |
 | `Raspi_DigiPi_Gehaeuse.blend` | Blender-Datei mit Gehäuse und Referenzplatinen |
-| `Raspi_DigiPi_Gehaeuse.3mf` | Bambu-Studio-Projekt (HQ-Profil) |
+| `Raspi_DigiPi_Gehaeuse.3mf` | Bambu-Studio-Projekt (Bambu-Standardprofile) |
 | `stl/` | Unterteil und Deckel, druckfertig ausgerichtet |
 | `bambu/` | Filament- und Prozessprofile für SUNLU PLA auf dem P1S |
 | `assets/fonts/JosefinSans-Regular.ttf` | Schriftart für die Gravur (SIL OFL) |
