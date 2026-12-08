@@ -5,6 +5,8 @@ Parametrisch in Blender per Python-Skript modelliert, gedruckt auf einem Bambu L
 
 Auch auf **MakerWorld**: [https://makerworld.com/de/models/3708965-raspi-moode-case](https://makerworld.com/de/models/3708965-raspi-moode-case)
 
+![Gehäuse gedruckt und montiert](assets/IMG_4758.jpeg)
+
 ![Gehäuse geschlossen – USB-Seite und moOde-Schriftzug](assets/render_gehaeuse.png)
 
 ![Gehäuse geschlossen – SD-Seite mit LED-Sichtlöchern, Pi-Anschlüsse](assets/render_schriftzug.png)
